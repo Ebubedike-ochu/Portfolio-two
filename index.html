@@ -3,9 +3,60 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Track My Portfolio Evolution</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <nav>
+        <div class="logo">Ebubedike</div>
+        <div class="menu-toggle" id="menu-toggle">
+      <div></div>
+      <div></div>
+      <div></div>
+    </div>
+        <div class="nav-links" id="nav-links">
+        <a href="#">home</a>
+        <a href="about.html">About</a>
+    </div>
+    </nav>
+    <h1 class="port">My Portfolio.</h1>
+    <div class="container">
+        <div class="card">
+        
+        <img src="/photo/ebubedike.jpg" >
+        <h1>Hi, i'm Ebubedike.</h1>
+        <p>This is a brief introduction about myself.</p>
+        <a href="about.html"><button type="button">About</button></a>
+    </div>
+
+    <!--second container-->
+     <div class="card">
+        
+        <img src="/photo/ebubedike.jpg" >
+        <h1>Hi, i'm Ebubedike.</h1>
+        <p>This is a brief introduction about myself.</p>
+        <a href="about.html"><button type="button">About</button></a>
+    </div>
+
+    <!--Third container-->
+     <div class="card">
+        
+        <img src="/photo/ebubedike.jpg" >
+        <h1>Hi, i'm Ebubedike.</h1>
+        <p>This is a brief introduction about myself.</p>
+        <a href="about.html"><button type="button">About</button></a>
+    </div>
+    
+    </div>
+    
+      <script>
+    const menuToggle = document.getElementById("menu-toggle");
+    const navLinks = document.getElementById("nav-links");
+
+    menuToggle.addEventListener("click", () => {
+      navLinks.classList.toggle("active");
+    });
+  </script>
     
 </body>
 </html>
